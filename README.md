@@ -1,6 +1,6 @@
 ## 👋 Olá, eu sou Antoni Cunha!
 
-🎓 Estudante de **Redes Computacional**  
+🎓 Estudante de **Analise e Desenvolvimento de Sistemas**  
 🖥️ Atualmente trabalho com **infraestrutura de TI e redes**  
 💻 Apaixonado por **tecnologia e desenvolvimento de software**   
 🌱 Sempre buscando aprender, evoluir e construir soluções que gerem impacto  
