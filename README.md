@@ -1,55 +1,68 @@
-## 👋 Olá, eu sou Antoni Cunha!
+# 👋 Olá, eu sou Antoni Cunha
 
-🎓 Estudante de **Analise e Desenvolvimento de Sistemas**  
-🖥️ Atualmente trabalho com **infraestrutura de TI e redes**  
-💻 Apaixonado por **tecnologia e desenvolvimento de software**   
-🌱 Sempre buscando aprender, evoluir e construir soluções que gerem impacto  
+🚀 Profissional de Infraestrutura de TI em transição para DevOps
 
-<h1 align="center">🚀 Antoni Eduardo Borges da Cunha</h1>
+Atualmente atuo com suporte N2 e infraestrutura, trabalhando com ambientes
+corporativos, redes, usuários, servidores e troubleshooting.
 
-<p align="center">
-  Profissional de Infraestrutura em transição para DevOps | Foco em Linux, automações e crescimento contínuo 💡
-</p>
+Meu objetivo é unir minha experiência prática em infraestrutura com
+automação, Linux, containers e Cloud para atuar como DevOps Engineer.
 
 ---
 
-### 👨‍💻 Quem sou eu
+## 🧑‍💻 Sobre mim
 
-Sou apaixonado por tecnologia e hoje atuo como Suporte Técnico N2 com experiência prática em ambientes corporativos. Lido diariamente com:
+- 🐧 Linux
+- 🐳 Docker
+- 🌐 Redes e troubleshooting
+- 🔐 Active Directory
+- ✉️ Zimbra
+- 🔧 Git/GitHub
+- ☁️ AWS
+- 📜 Shell Script
+- 📦 CI/CD
+- 🏗️ Infrastructure as Code
 
-- 🧩 Gerenciamento de usuários e permissões no Active Directory
-- ✉️ Administração de contas e grupos no Zimbra
-- 🔐 Suporte técnico direto a usuários e infraestrutura de rede
-- 🌐 Diagnóstico, configuração e manutenção de redes Wi-Fi
-
-Sou responsável também por **orientar novos colaboradores**, o que reforça minha capacidade de organização e liderança técnica.
-
----
-
-### 🐧 Transição real para DevOps
-
-Em paralelo ao meu trabalho, estou em uma jornada intensa de transição para DevOps. Já utilizo Linux como meu sistema principal e venho aplicando diariamente:
-
-- 🔧 Git e GitHub para versionamento e organização de estudos
-- 🐳 Docker e containers para ambientes isolados
-- 📜 Shell Script para automações de tarefas repetitivas
-- 📦 Simulações de CI/CD pipelines em laboratório pessoal
-- ☁️ Conceitos de infraestrutura como código (IaC)
+🎓 Estudante de Análise e Desenvolvimento de Sistemas.
 
 ---
 
-### 🧠 Filosofia de aprendizado
+## 🚀 Atualmente estudando
 
-Acredito que conhecimento técnico precisa vir com **atitude profissional**, e por isso mantenho um ciclo contínuo de aprendizado, prática, versão e compartilhamento. Não espero a oportunidade: **eu a crio** todos os dias com estudos e projetos práticos.
-
+- AWS
+- Docker
+- Kubernetes
+- Terraform
+- CI/CD
+- Python
+- Linux
+- Observabilidade
 
 ---
 
-### 🎯 Objetivo
+## 🧪 Homelab & Projetos
 
-Conquistar minha primeira oportunidade na área de **DevOps Júnior**, onde eu possa unir minha bagagem prática em infraestrutura com meu entusiasmo por automação, Linux e boas práticas de engenharia moderna.
+Tenho um laboratório próprio para praticar conceitos de infraestrutura,
+monitoramento, containers, redes e automação.
 
-Se você leu até aqui... obrigado! Vamos conversar? 🚀
+Projetos em desenvolvimento:
+
+- 🐳 Dockerized applications
+- 📊 Zabbix + Grafana
+- 🌐 pfSense + redes
+- ⚙️ Automação com Shell/Python
+- 🚀 CI/CD
+- ☁️ AWS
+
+---
+
+## 🎯 Objetivo
+
+Conquistar uma oportunidade como **DevOps Engineer Jr / Cloud Engineer Jr /
+Infrastructure Engineer Jr**, aplicando minha experiência prática em
+infraestrutura e evoluindo continuamente em Cloud, automação e DevOps.
+
+---
 
 
 ## Minhas redes socias
